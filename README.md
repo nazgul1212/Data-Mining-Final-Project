@@ -5,9 +5,22 @@ Data Mining Final Project, CDC Diabetes Health Indicators (BRFSS 2015)
 
 ## Team
 
-- Khurshitova Nazgul
-- Tanatar Aruzhan
-- Yessentay Adilet
+- Khurshitova Nazgul:  Modeling and results
+ • The baseline model plus the other 4 models
+ • Evaluation: accuracy, recall, ROC-AUC, confusion matrix
+ • Comparing the models (Gradient Boosting wins with 79% recall and 0.82 ROC-AUC)
+ • Checking the hypotheses and writing the conclusion
+- Tanatar Aruzhan: Feature engineering and preparation
+ • The 4 new features and why each one helps
+ • Encoding, scaling and the train/test split
+ • Handling the class imbalance
+ • PCA or feature selection, if your notebook has it
+- Yessentay Adilet: Data and EDA
+ • Introduction, problem and hypotheses
+ • Loading the dataset and describing it
+ • Cleaning: missing values, duplicates, data types
+ • The EDA charts and what they show
+
 
 
   
@@ -78,27 +91,9 @@ pip install ucimlrepo        # optional: only needed if the CSV is not in the fo
 
 | Member | Contribution |
 |---|---|
-| Khurshitova Nazgul | 
-  Modeling and results
- • The baseline model plus the other 4 models
- • Evaluation: accuracy, recall, ROC-AUC, confusion matrix
- • Comparing the models (Gradient Boosting wins with 79% recall and 0.82 ROC-AUC)
- • Checking the hypotheses and writing the conclusion
- |
-| Tanatar Aruzhan | 
-Feature engineering and preparation
- • The 4 new features and why each one helps
- • Encoding, scaling and the train/test split
- • Handling the class imbalance
- • PCA or feature selection, if your notebook has it
- |
-| Yessentay Adilet | 
- Data and EDA
- • Introduction, problem and hypotheses
- • Loading the dataset and describing it
- • Cleaning: missing values, duplicates, data types
- • The EDA charts and what they show
- |
+| Khurshitova Nazgul |  [ part3/ slides/report parts] |
+| Tanatar Aruzhan |   [ part2 / slides/report parts]|
+| Yessentay Adilet |  [part1 / slides / report parts] |
 
 ## Limitations
 
