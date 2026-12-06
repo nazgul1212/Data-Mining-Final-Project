@@ -5,9 +5,12 @@ Data Mining Final Project, CDC Diabetes Health Indicators (BRFSS 2015)
 
 ## Team
 
-- Khurshitova Nazgul: 
-- Tanatar Aruzhan: 
-- Yessentay Adilet: 
+- Khurshitova Nazgul
+- Tanatar Aruzhan
+- Yessentay Adilet
+
+
+  
 Course: Data Mining, KBTU, 2026
 
 ## Problem
