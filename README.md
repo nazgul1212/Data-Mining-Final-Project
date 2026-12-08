@@ -15,7 +15,7 @@ Data Mining Final Project, CDC Diabetes Health Indicators (BRFSS 2015)
  • Encoding, scaling and the train/test split
  • Handling the class imbalance
  • PCA or feature selection, if your notebook has it
-- Yessentay Adilet: Data and EDA
+- Yessentay Adil: Data and EDA
  • Introduction, problem and hypotheses
  • Loading the dataset and describing it
  • Cleaning: missing values, duplicates, data types
